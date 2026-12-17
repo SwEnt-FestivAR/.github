@@ -14,7 +14,7 @@ BUTTONS = [
     ("home", "🏠", "Home", LIME), ("use-conditions", "🛟", "Use conditions", LIME),
     ("dashboard", "📊", "Dashboard", CYAN), ("preview", "🎬", "Preview", CYAN),
     ("demos", "🎥", "Demos", CYAN), ("documentation", "📚", "Documentation", CYAN),
-    ("architecture", "🧩", "Architecture diagram", PINK),
+    ("architecture", "🧩", "Architecture diagram", PINK), ("figma", "🎨", "Figma", PINK),
     ("contribution", "🤝", "Contribution", AMBER), ("ai-pipelines", "🤖", "AI pipelines", AMBER),
     ("link-screen", "🧭", "Link your screen", AMBER), ("issue-template", "📝", "Issue template", AMBER),
     ("pr-template", "🔀", "PR template", AMBER), ("review-template", "🔍", "Review template", AMBER),
