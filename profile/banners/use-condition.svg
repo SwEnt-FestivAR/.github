@@ -1,35 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#10160a"/>
-      <stop offset="0.55" stop-color="#3b5a12"/>
-      <stop offset="1" stop-color="#c8ee33"/>
+      <stop offset="0" stop-color="#121410"/>
+      <stop offset="0.55" stop-color="#1B2410"/>
+      <stop offset="1" stop-color="#4A6600"/>
     </linearGradient>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.08"/>
+      <circle cx="2" cy="2" r="1.2" fill="#D9FF3D" fill-opacity="0.12"/>
     </pattern>
   </defs>
 
   <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
   <rect width="1200" height="300" rx="20" fill="url(#grid)"/>
 
-  <g transform="translate(760 45)" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="0" y="26" width="180" height="150" rx="16" fill="#ffffff" fill-opacity="0.10"/>
+  <g transform="translate(760 45)" fill="none" stroke="#D9FF3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="26" width="180" height="150" rx="16" fill="#D9FF3D" fill-opacity="0.10"/>
     <g>
-      <circle cx="30" cy="62" r="11" fill="#ffffff" fill-opacity="0.2"/><path d="M25 62 l4 4 l7 -8"/><path d="M54 62 H150" stroke-opacity="0.7"/>
-      <circle cx="30" cy="102" r="11" fill="#ffffff" fill-opacity="0.2"/><path d="M25 102 l4 4 l7 -8"/><path d="M54 102 H150" stroke-opacity="0.7"/>
-      <circle cx="30" cy="142" r="11" fill="#ffffff" fill-opacity="0.2"/><path d="M25 142 l4 4 l7 -8"/><path d="M54 142 H150" stroke-opacity="0.7"/>
+      <circle cx="30" cy="62" r="11" fill="#D9FF3D" fill-opacity="0.2"/><path d="M25 62 l4 4 l7 -8"/><path d="M54 62 H150" stroke-opacity="0.7"/>
+      <circle cx="30" cy="102" r="11" fill="#D9FF3D" fill-opacity="0.2"/><path d="M25 102 l4 4 l7 -8"/><path d="M54 102 H150" stroke-opacity="0.7"/>
+      <circle cx="30" cy="142" r="11" fill="#D9FF3D" fill-opacity="0.2"/><path d="M25 142 l4 4 l7 -8"/><path d="M54 142 H150" stroke-opacity="0.7"/>
     </g>
-    <circle cx="275" cy="100" r="66" fill="#ffffff" fill-opacity="0.12"/>
+    <circle cx="275" cy="100" r="66" fill="#D9FF3D" fill-opacity="0.12"/>
     <circle cx="275" cy="100" r="66" stroke-dasharray="6 7" stroke-opacity="0.6"/>
     <path d="M250 84 a25 25 0 1 1 38 21 c-9 6 -13 11 -13 22" stroke-width="7"/>
-    <circle cx="275" cy="152" r="5" fill="#ffffff" stroke="none"/>
+    <circle cx="275" cy="152" r="5" fill="#D9FF3D" stroke="none"/>
   </g>
 
-  <rect x="64" y="62" width="44" height="4" rx="2" fill="#c8ee33"/>
-  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#ffffff">
-    <text x="64" y="102" font-size="18" font-weight="600" letter-spacing="4" fill-opacity="0.75">TERMS · ROLES · TUTORIAL</text>
+  <rect x="64" y="62" width="44" height="4" rx="2" fill="#D9FF3D"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#F2F4EC">
+    <text x="64" y="102" font-size="18" font-weight="600" letter-spacing="4" fill="#D9FF3D">TERMS · ROLES · TUTORIAL</text>
     <text x="62" y="164" font-size="58" font-weight="800">Help Center</text>
-    <text x="64" y="208" font-size="23" font-weight="500" fill-opacity="0.8">Everything volunteers need to know</text>
+    <text x="64" y="208" font-size="23" font-weight="500" fill="#C2C6B4">Everything volunteers need to know</text>
   </g>
 </svg>
