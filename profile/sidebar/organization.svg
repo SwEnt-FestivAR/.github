@@ -1,0 +1,8 @@
+<!-- Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com> -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 34" width="240" height="34" role="img" aria-label="All the repositories">
+  <rect x="0.5" y="0.5" width="239" height="33" rx="8" fill="#17180F" stroke="#E6E9DC" stroke-opacity="0.45"/>
+  <rect x="0.5" y="0.5" width="5" height="33" rx="2.5" fill="#E6E9DC"/>
+  <text x="22" y="22" font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif" font-size="14">🌐</text>
+  <text x="46" y="22" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F2F4EC">All the repositories</text>
+  <text x="224" y="22" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E6E9DC">›</text>
+</svg>
